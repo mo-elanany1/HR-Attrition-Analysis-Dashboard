@@ -20,6 +20,10 @@ This project provides a comprehensive analysis of employee attrition patterns wi
 * **Python (Pandas/Plotly):** For data preprocessing and exploratory analysis.
 * **Excel/CSV:** Data source.
 
+<p align="center">
+  <img src="Hr.png" alt="HR Attrition Dashboard" width="800">
+</p>
+
 ## How to View:
 * You can view the interactive Tableau Dashboard [https://lnkd.in/gjuZtusc].
 * The Python analysis script is available in the `analysis.py` file.
