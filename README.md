@@ -21,5 +21,5 @@ This project provides a comprehensive analysis of employee attrition patterns wi
 * **Excel/CSV:** Data source.
 
 ## How to View:
-* You can view the interactive Tableau Dashboard [INSERT_LINK_HERE].
+* You can view the interactive Tableau Dashboard [https://lnkd.in/gjuZtusc].
 * The Python analysis script is available in the `analysis.py` file.
