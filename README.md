@@ -23,7 +23,7 @@ This project provides a comprehensive analysis of employee attrition patterns wi
 ## Dashboard Preview
 
 ### Overview Dashboard
-![HR Attrition Dashboard](Hr.png)
+![Dashboard](Images/dashboard.png)
 
 
 ## How to View:
