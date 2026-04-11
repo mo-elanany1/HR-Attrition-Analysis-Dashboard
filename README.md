@@ -1,8 +1,9 @@
 # HR Attrition Analysis Dashboard 📊
 
+# Tableau Dashboard
 ## Project Overview
 This project provides a comprehensive analysis of employee attrition patterns within an organization. The goal is to identify key factors leading to employee turnover and provide actionable insights for the HR department.
-# Tableau Dashboard
+
 
 ### Key Metrics (KPIs):
 * **Total Employees:** 1,480
