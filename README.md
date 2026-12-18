@@ -1,32 +1,26 @@
-# HR Attrition Analysis Dashboard 📊
+# HR Attrition Analysis Dashboard
 
-# Tableau Dashboard
-## Project Overview
-This project provides a comprehensive analysis of employee attrition patterns within an organization. The goal is to identify key factors leading to employee turnover and provide actionable insights for the HR department.
+Tableau dashboard on employee attrition: where turnover concentrates, and which factors move with it.
 
+## Key metrics
 
-### Key Metrics (KPIs):
-* **Total Employees:** 1,480
-* **Avg Monthly Income:** $6,505
-* **Attrition Rate:** 16.1%
-* **Avg Performance Rating:** 2.7/4
+- Total employees: 1,480
+- Average monthly income: $6,505
+- Attrition rate: 16.1%
+- Average performance rating: 2.7 / 4
 
-## Visualizations Included:
-1.  **Job Satisfaction Distribution:** A breakdown of satisfaction levels across departments.
-2.  **Attrition by Department:** Shows that R&D has the highest turnover volume (133).
-3.  **Attrition by Age Group:** Highlights that the 26-35 age bracket is the most volatile.
-4.  **Education Field Impact:** Visualization of how different educational backgrounds correlate with monthly rates.
+## What the dashboard shows
 
-## Technologies Used:
-* **Tableau:** For the interactive dashboard.
-* **Python (Pandas/Plotly):** For data preprocessing and exploratory analysis.
-* **Excel/CSV:** Data source.
+1. Job satisfaction distribution across departments
+2. Attrition by department: R&D carries the highest turnover volume (133)
+3. Attrition by age band: the 26-35 group is the most volatile
+4. Education field: how educational background relates to the monthly figures
 
-## Dashboard Preview
+## Preview
 
 ![HR Attrition Dashboard](New%20folder/Hr.png)
 
+## Tools
 
-## How to View:
-* You can view the interactive Tableau Dashboard [https://lnkd.in/gjuZtusc].
-* The Python analysis script is available in the `analysis.py` file.
+- Tableau for the dashboard
+- Excel / CSV as the data source
